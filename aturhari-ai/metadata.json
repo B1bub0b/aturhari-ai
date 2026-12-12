@@ -1,0 +1,6 @@
+{
+  "name": "AturHari AI",
+  "description": "Asisten Penjadwalan Harian & Pengingat Pintar berbasis AI untuk merancang timeline harian realistis dari teks dan foto catatan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
